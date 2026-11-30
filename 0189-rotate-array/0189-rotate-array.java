@@ -4,13 +4,12 @@ class Solution {
         int n = nums.length;
         k%=n;
 
-        reverse(nums,0,n-1);
-        reverse(nums,0,k-1);
-        reverse(nums,k,n-1);
-
+        reverse(0,n-1,nums);
+        reverse(0,k-1,nums);
+        reverse(k,n-1,nums);
     }
 
-    private void reverse(int []nums,int left,int right){
+    private void reverse (int left,int right,int []nums){
 
         while(left<=right){
             int temp = nums[left];
