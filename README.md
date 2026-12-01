@@ -55,6 +55,7 @@ java Solution
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0433-minimum-genetic-mutation](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0740-delete-and-earn](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0752-open-the-lock) |
@@ -113,6 +114,7 @@ java Solution
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
