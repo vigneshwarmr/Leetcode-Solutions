@@ -1,7 +1,7 @@
 class Solution {
     public int majorityElement(int[] nums) {
         
-        int people =0;
+        int people = 0;
         int count=0;
 
         for(int num:nums){
@@ -13,6 +13,7 @@ class Solution {
                 count++;
             }else count--;
         }
+
         return people;
     }
 }
