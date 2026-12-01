@@ -6,14 +6,12 @@ class Solution {
 
         for(int num:nums){
             if(count==0){
-                people=num;
+                num=people;
             }
-            
+
             if(num==people){
                 count++;
-            }else{
-                count--;
-            }
+            }else count--;
         }
         return people;
     }
