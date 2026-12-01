@@ -1,5 +1,6 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
+        
         int n = nums.length;
 
         HashMap<Integer,Integer> map = new HashMap<>();
@@ -11,8 +12,8 @@ class Solution {
                 return new int[]{map.get(result),i};
             }
             map.put(nums[i],i);
-        }  
+        }
 
- return new int[]{};
-}
+        return new int[]{};
+    }
 }
