@@ -56,6 +56,7 @@ java Solution
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0433-minimum-genetic-mutation](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0740-delete-and-earn](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0752-open-the-lock) |
@@ -123,6 +124,7 @@ java Solution
 | [0064-minimum-path-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0120-triangle) |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0213-house-robber-ii) |
@@ -363,6 +365,7 @@ java Solution
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -373,6 +376,7 @@ java Solution
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Greedy
@@ -480,4 +484,12 @@ java Solution
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
