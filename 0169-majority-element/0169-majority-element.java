@@ -6,7 +6,7 @@ class Solution {
 
         for(int num:nums){
             if(count==0){
-                num=people;
+                people=num;
             }
 
             if(num==people){
