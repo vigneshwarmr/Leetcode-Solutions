@@ -6,16 +6,16 @@ class Solution {
         int Element1=0;
         int Element2=0;
 
-        for(int i=0;i<nums.length;i++){
-            if(count1==0 && nums[i]!=Element2){
-                Element1=nums[i];
+        for(int num:nums){
+            if(count1==0 && num!=Element2){
+                Element1=num;
                 count1=1;
-            }else if(count2==0 && nums[i]!=Element1){
-                Element2=nums[i];
+            }else if(count2==0 && num!=Element1){
+                Element2=num;
                 count2=1;
-            }else if(nums[i]==Element1){
+            }else if(num==Element1){
                 count1++;
-            }else if (nums[i]==Element2){
+            }else if(num==Element2){
                 count2++;
             }else{
                 count1--;
@@ -25,7 +25,7 @@ class Solution {
 
         count1=0;
         count2=0;
-        int threshold = nums.length/3;
+        int threshold= nums.length/3;
         List<Integer> result = new ArrayList<>();
 
         for(int num:nums){
@@ -34,8 +34,9 @@ class Solution {
         }
 
         if(count1>threshold)result.add(Element1);
-        if(count2>threshold && Element1!=Element2 )result.add(Element2);
+        if(count2 >threshold && Element1!=Element2)result.add(Element2);
 
         return result;
     }
+
 }
