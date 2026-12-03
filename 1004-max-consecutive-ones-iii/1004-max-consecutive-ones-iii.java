@@ -5,7 +5,9 @@ class Solution {
         int left=0;
 
         for(int right=0;right<nums.length;right++){
-            if(nums[right]==0)zeroCount++;
+            if(nums[right]==0){
+                zeroCount++;
+            }
 
             while(zeroCount>k){
                 if(nums[left]==0){
@@ -14,7 +16,7 @@ class Solution {
                 left++;
             }
 
-            maxCount=Math.max(maxCount,right-left+1);
+            maxCount= Math.max(maxCount,right-left+1);
         }
         return maxCount;
     }
