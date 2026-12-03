@@ -128,6 +128,7 @@ java Solution
 | [0055-jump-game](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -365,6 +366,7 @@ java Solution
 | [0015-3sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0283-move-zeroes) |
@@ -383,6 +385,7 @@ java Solution
 | ------- |
 | [0015-3sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -515,4 +518,12 @@ java Solution
 | ------- |
 | [0169-majority-element](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
