@@ -1,6 +1,6 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int n =nums.length;
+        int n= nums.length;
         int low=0;
         int mid=0;
         int high=n-1;
@@ -18,9 +18,8 @@ class Solution {
             }
         }
     }
-    private void swap(int[]nums,int left,int right){
-        
-        int temp = nums[left];
+    private void swap (int[]nums,int left,int right){
+        int temp= nums[left];
         nums[left]=nums[right];
         nums[right]=temp;
     }
