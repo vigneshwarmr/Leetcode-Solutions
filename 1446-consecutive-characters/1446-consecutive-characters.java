@@ -7,9 +7,9 @@ class Solution {
             if(s.charAt(i)==s.charAt(i-1)){
                 streak++;
                 best = Math.max(best,streak);
-                continue;
-            }
+            }else{
             streak=1;
+            }
         }
         return best;
     }
