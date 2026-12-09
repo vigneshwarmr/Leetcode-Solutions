@@ -1,32 +1,47 @@
+import java.util.*;
+import java.util.concurrent.locks.*;
 class Foo {
-    private Semaphore secondSemaphore;
-    private Semaphore thirdSemaphore;
+    private final Lock lock = new ReentrantLock();
+    private final Condition cond = lock.newCondition();
+    private int step=1;
 
     public Foo() {
-        secondSemaphore = new Semaphore(0);
-        thirdSemaphore = new Semaphore(0);
+        
     }
 
     public void first(Runnable printFirst) throws InterruptedException {
-        
-        // printFirst.run() outputs "first". Do not change or remove this line.
-        printFirst.run();
-        secondSemaphore.release();
-
+        lock.lock();
+        try{
+            printFirst.run();
+            step=2;
+            cond.signalAll();
+        }finally{
+            lock.unlock();
+        }  
     }
 
     public void second(Runnable printSecond) throws InterruptedException {
-        
-        // printSecond.run() outputs "second". Do not change or remove this line.
-        secondSemaphore.acquire();
-        printSecond.run();
-        thirdSemaphore.release();
-
+       lock.lock();
+       try{
+        while(step<2)
+            cond.await();
+            printSecond.run();
+            step=3;
+            cond.signalAll();
+        }
+        finally{
+            lock.unlock();
+        }   
     }
 
     public void third(Runnable printThird) throws InterruptedException {
-        thirdSemaphore.acquire();
-        // printThird.run() outputs "third". Do not change or remove this line.
-        printThird.run();
+        lock.lock();
+
+        try{
+            while(step<3)cond.await();
+            printThird.run();
+        }finally{
+            lock.unlock();
+        }
     }
 }
