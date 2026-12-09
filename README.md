@@ -557,4 +557,8 @@ java Solution
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0075-sort-colors) |
+## Concurrency
+|  |
+| ------- |
+| [1114-print-in-order](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1114-print-in-order) |
 <!---LeetCode Topics End-->
