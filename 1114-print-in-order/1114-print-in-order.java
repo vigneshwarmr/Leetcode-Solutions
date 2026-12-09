@@ -16,24 +16,26 @@ class Foo {
             cond.signalAll();
         }finally{
             lock.unlock();
-        }  
+        }
+        
     }
 
     public void second(Runnable printSecond) throws InterruptedException {
-       lock.lock();
-       try{
-        while(step<2)
-            cond.await();
+        
+        lock.lock();
+
+        try{
+            while(step<2)cond.await();
             printSecond.run();
             step=3;
             cond.signalAll();
-        }
-        finally{
+        }finally{
             lock.unlock();
-        }   
+        }
     }
 
     public void third(Runnable printThird) throws InterruptedException {
+        
         lock.lock();
 
         try{
