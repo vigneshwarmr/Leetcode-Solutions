@@ -1,5 +1,4 @@
 import java.util.*;
-import java.util.concurrent.locks.*;
 class Foo {
     private final Lock lock = new ReentrantLock();
     private final Condition cond = lock.newCondition();
