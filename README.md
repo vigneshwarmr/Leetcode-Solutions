@@ -587,4 +587,5 @@ java Solution
 |  |
 | ------- |
 | [0595-big-countries](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0595-big-countries) |
+| [1683-invalid-tweets](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
