@@ -583,4 +583,8 @@ java Solution
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
