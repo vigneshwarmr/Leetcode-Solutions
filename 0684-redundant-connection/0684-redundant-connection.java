@@ -20,11 +20,11 @@ class DSU{
         return parent[x];
     }
 
-    public void union(int x,int y){
+    public boolean union(int x,int y){
         int nx = find(x);
         int ny = find(y);
         
-        if(nx==ny)return ;
+        if(nx==ny)return false;
 
         if(rank[nx]<rank[ny]){
             parent[nx]=ny;
@@ -34,6 +34,7 @@ class DSU{
             parent[nx]=ny;
             rank[ny]++;
         }
+        return true;
     }
 }
 class Solution {
@@ -42,11 +43,7 @@ class Solution {
         DSU dsu = new DSU(n);
 
         for(int[]edge:edges){
-            int root1= dsu.find(edge[0]);
-            int root2= dsu.find(edge[1]);
-
-            if(root1==root2)return edge;
-            dsu.union(root1,root2);
+            if(!dsu.union(edge[0],edge[1]))return edge;
         }
     
     return new int[0];
