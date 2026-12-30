@@ -21,7 +21,7 @@ class disjoint{
 
     public void union(int x,int y){
         int nx = find(x);
-        int ny = find(y);
+        int ny= find(y);
 
         if(nx==ny)return;
 
@@ -34,76 +34,76 @@ class disjoint{
         }
     }
 }
-       
+  
 class Solution {
-    int[]dr = {-1,1,0,0};
-    int[]dc= {0,0,-1,1};
+    int[]dr ={0,0,-1,1};
+    int []dc={-1,1,0,0};
 
-    public boolean isValid(int m,int n, int nr,int nc){
-        return nr>=0 && nr<n && nc >=0 && nc<m;
+    public boolean isValid(int n ,int m ,int nr,int nc){
+        return nr>=0 && nr<n && nc>=0 && nc<m;
     }
 
-    public void mergeIsland (int[][]grid, disjoint ds){
+    public void mergeIsland(int[][] grid,disjoint ds) {
         int n = grid.length;
         int m = grid[0].length;
 
-        for(int row =0;row<n;row++){
-            for(int col =0;col<m;col++){
+        for(int row=0;row<n;row++){
+            for(int col=0;col<m;col++){
                 if(grid[row][col]==0)continue;
 
                 for(int i=0;i<4;i++){
-                    int nr = row + dr[i];
-                    int nc = col + dc[i];
+                    int nr = dr[i]+row;
+                    int nc= dc[i]+col;
 
                     if(isValid(n,m,nr,nc)){
                         if(grid[nr][nc]==1){
-                            int Nodeno = row *m +col;
+                            int NodeNo = row*m +col;
                             int adjNode = nr*m +nc;
-                            ds.union(Nodeno,adjNode);
+                            ds.union(NodeNo,adjNode);
                         }
                     }
                 }
             }
         }
     }
+
     public int largestIsland(int[][] grid) {
         int n = grid.length;
         int m = grid[0].length;
-        disjoint ds = new disjoint(n*m);
-        int ans =0;
+        int ans=0;
 
+        disjoint ds = new disjoint (n*m);
         mergeIsland(grid,ds);
+    
 
-        for(int row =0;row<n;row++){
-            for(int col =0;col<m;col++){
-                
+          for(int row=0;row<n;row++){
+            for(int col=0;col<m;col++){
                 if(grid[row][col]==1)continue;
-                Set<Integer> components = new HashSet<>();
+                 Set<Integer> component = new HashSet<>();
 
                 for(int i=0;i<4;i++){
-                    int nr = row + dr[i];
-                    int nc = col + dc[i];
+                    int nr = dr[i]+row;
+                    int nc= dc[i]+col;
 
                     if(isValid(n,m,nr,nc)){
                         if(grid[nr][nc]==1){
                             int adjNode = nr*m +nc;
-                            components.add(ds.find(adjNode));
+                            component.add(ds.find(adjNode));
                         }
                     }
                 }
-                int maxSize =0;
+                int maxSize=0;
 
-                for(int parent: components){
+                for(int parent:component){
                     maxSize+=ds.size[parent];
                 }
-                ans = Math.max(ans,maxSize+1);
+                ans= Math.max(ans,maxSize+1);
             }
-        }
-
-        for(int i=0;i<n*m;i++){
+          }
+          for(int i=0;i<n*m;i++){
             ans = Math.max(ans,ds.size[ds.find(i)]);
-        }
+          }
+          return ans;
 
-        return ans;
     }
 }
