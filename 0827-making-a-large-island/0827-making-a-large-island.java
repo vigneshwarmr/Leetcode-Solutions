@@ -74,13 +74,13 @@ class Solution {
 
         disjoint ds = new disjoint (n*m);
         mergeIsland(grid,ds);
-    
+
+        Set<Integer> component = new HashSet<>();
 
           for(int row=0;row<n;row++){
             for(int col=0;col<m;col++){
                 if(grid[row][col]==1)continue;
-                 Set<Integer> component = new HashSet<>();
-
+                component.clear();
                 for(int i=0;i<4;i++){
                     int nr = dr[i]+row;
                     int nc= dc[i]+col;
