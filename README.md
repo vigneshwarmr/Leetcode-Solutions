@@ -593,6 +593,7 @@ java Solution
 | ------- |
 | [0584-find-customer-referee](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0595-big-countries) |
+| [0610-triangle-judgement](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1683-invalid-tweets) |
