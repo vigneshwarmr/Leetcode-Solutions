@@ -1,8 +1,8 @@
-class disjoint{
+class DSU{
     int[]parent;
     int[]size;
 
-    public disjoint(int n){
+    public DSU(int n){
         parent = new int[n];
         size = new int[n];
 
@@ -34,76 +34,81 @@ class disjoint{
         }
     }
 }
-  
-class Solution {
-    int[]dr ={0,0,-1,1};
-    int []dc={-1,1,0,0};
 
-    public boolean isValid(int n ,int m ,int nr,int nc){
-        return nr>=0 && nr<n && nc>=0 && nc<m;
+class Solution {
+    int[]dr = {0,0,-1,1};
+    int[]dc= {-1,1,0,0};
+    
+    public boolean isValid(int n,int m ,int nr,int nc){
+        return nr>=0 && nr<n && nc>=0 & nc<m;
     }
 
-    public void mergeIsland(int[][] grid,disjoint ds) {
+    private void mergeIsland(int[][]grid,DSU dsu){
         int n = grid.length;
         int m = grid[0].length;
 
         for(int row=0;row<n;row++){
-            for(int col=0;col<m;col++){
+            for(int col=0;col<m ;col++){
                 if(grid[row][col]==0)continue;
+                    for(int i=0;i<4;i++){
+                        int nr = dr[i]+row;
+                        int nc= dc[i]+col;
 
-                for(int i=0;i<4;i++){
-                    int nr = dr[i]+row;
-                    int nc= dc[i]+col;
+                        if(isValid(n,m,nr,nc)){
+                            if(grid[nr][nc]==1){
+                                int NodeNo = row*m + col;
+                                int AdjNode = nr*m+nc;
 
-                    if(isValid(n,m,nr,nc)){
-                        if(grid[nr][nc]==1){
-                            int NodeNo = row*m +col;
-                            int adjNode = nr*m +nc;
-                            ds.union(NodeNo,adjNode);
+                                dsu.union(NodeNo,AdjNode);
+                            }
                         }
                     }
                 }
             }
         }
-    }
+    
 
     public int largestIsland(int[][] grid) {
         int n = grid.length;
-        int m = grid[0].length;
+        int m = grid.length;
+
+        DSU dsu =new DSU(n*m);
+        mergeIsland(grid,dsu);
         int ans=0;
+        Set<Integer> component= new HashSet<>();
 
-        disjoint ds = new disjoint (n*m);
-        mergeIsland(grid,ds);
+        for(int row=0;row<n;row++){
+            for(int col=0;col<m ;col++){
+                if(grid[row][col]==0){
+                    component.clear();
 
-        Set<Integer> component = new HashSet<>();
+                    for(int i=0;i<4;i++){
+                        int nr = dr[i]+row;
+                        int nc= dc[i]+col;
 
-          for(int row=0;row<n;row++){
-            for(int col=0;col<m;col++){
-                if(grid[row][col]==1)continue;
-                component.clear();
-                for(int i=0;i<4;i++){
-                    int nr = dr[i]+row;
-                    int nc= dc[i]+col;
-
-                    if(isValid(n,m,nr,nc)){
-                        if(grid[nr][nc]==1){
-                            int adjNode = nr*m +nc;
-                            component.add(ds.find(adjNode));
+                        if(isValid(n,m,nr,nc)){
+                            if(grid[nr][nc]==1){
+                            int AdjNode = nr*m+nc;
+                            component.add(dsu.find(AdjNode));
+                            }
                         }
                     }
                 }
                 int maxSize=0;
 
-                for(int parent:component){
-                    maxSize+=ds.size[parent];
+                for(int x:component){
+                    maxSize+= dsu.size[x];
                 }
-                ans= Math.max(ans,maxSize+1);
+                ans = Math.max(ans,maxSize+1);
             }
-          }
-          for(int i=0;i<n*m;i++){
-            ans = Math.max(ans,ds.size[ds.find(i)]);
-          }
-          return ans;
+        }
 
-    }
+            for(int i=0;i<n*m;i++){
+                ans= Math.max(ans,dsu.size[dsu.find(i)]);
+            }
+        
+
+            return ans;
+    
+}
 }
