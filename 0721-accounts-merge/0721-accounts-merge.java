@@ -50,35 +50,34 @@ class Solution {
             }
         }
 
-        List<List<String>> mergedMail = new  ArrayList<>();
+        List<List<String>> mergedMail = new ArrayList<>();
 
         for(int i=0;i<n;i++){
             mergedMail.add(new ArrayList<>());
         }
 
-        for(Map.Entry<String,Integer> map : mapMailNode.entrySet()){
-            String mail = map.getKey();
-            int node = dsu.find(map.getValue());
+        for(Map.Entry<String,Integer> it :mapMailNode.entrySet()){
+            String mail = it.getKey();
+            int node = dsu.find(it.getValue());
             mergedMail.get(node).add(mail);
-
         }
 
-        List<List<String>> result = new  ArrayList<>();
+        List<List<String>> result = new ArrayList<>();
 
         for(int i=0;i<n;i++){
             if(mergedMail.get(i).isEmpty())continue;
             Collections.sort(mergedMail.get(i));
 
-            List<String> temp = new  ArrayList<>();
+            List<String>temp = new ArrayList<>();
             temp.add(accounts.get(i).get(0));
 
-            for(String mail :mergedMail.get(i)){
+            for(String mail:mergedMail.get(i)){
                 temp.add(mail);
             }
             result.add(temp);
         }
-        return result;
 
+    return result;
 
     }
 }
