@@ -35,9 +35,9 @@ class DSU{
 
 class Solution {
     public List<List<String>> accountsMerge(List<List<String>> accounts) {
-        int n = accounts.size();
-        Map<String,Integer> mapMailNode = new HashMap<>();
+        int n =accounts.size();
         DSU dsu = new DSU(n);
+        Map<String,Integer> mapMailNode = new HashMap<>();
 
         for(int i=0;i<n;i++){
             for(int j=1;j<accounts.get(i).size();j++){
@@ -56,7 +56,7 @@ class Solution {
             mergedMail.add(new ArrayList<>());
         }
 
-        for(Map.Entry<String,Integer> it :mapMailNode.entrySet()){
+        for(Map.Entry<String,Integer> it:mapMailNode.entrySet()){
             String mail = it.getKey();
             int node = dsu.find(it.getValue());
             mergedMail.get(node).add(mail);
@@ -64,20 +64,23 @@ class Solution {
 
         List<List<String>> result = new ArrayList<>();
 
+
         for(int i=0;i<n;i++){
             if(mergedMail.get(i).isEmpty())continue;
             Collections.sort(mergedMail.get(i));
 
-            List<String>temp = new ArrayList<>();
+            List<String> temp = new ArrayList<>();
             temp.add(accounts.get(i).get(0));
-
             for(String mail:mergedMail.get(i)){
                 temp.add(mail);
             }
+
             result.add(temp);
         }
 
-    return result;
+        return result;
+
+
 
     }
 }
