@@ -1,8 +1,9 @@
 class Solution {
     public int reverse(int x) {
         
-        int res =0;
-        Boolean isNegative =x<0;
+        int res=0;
+        boolean isNegative = x<0;
+
         String str = String.valueOf(Math.abs(x));
         StringBuilder sb = new StringBuilder(str).reverse();
 
@@ -12,7 +13,6 @@ class Solution {
             return 0;
         }
 
-        return isNegative ? -res :res;
-
+        return isNegative ?-res:res;
     }
 }
