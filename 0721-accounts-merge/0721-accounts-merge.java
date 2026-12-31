@@ -1,7 +1,7 @@
-class disjoint{
+class DSU{
     int[]parent;
     int[]size;
-    public disjoint(int n){
+    public DSU(int n){
         parent = new int[n];
         size = new int[n];
 
@@ -35,50 +35,50 @@ class disjoint{
 
 class Solution {
     public List<List<String>> accountsMerge(List<List<String>> accounts) {
-        int n= accounts.size();
-        Map<String,Integer> MapMailNode = new HashMap<>();
-        disjoint ds = new disjoint(n);
+        int n = accounts.size();
+        Map<String,Integer> mapMailNode = new HashMap<>();
+        DSU dsu = new DSU(n);
 
         for(int i=0;i<n;i++){
             for(int j=1;j<accounts.get(i).size();j++){
                 String mail = accounts.get(i).get(j);
-                if(!MapMailNode.containsKey(mail)){
-                    MapMailNode.put(mail,i);
-                }else {
-                    ds.union(i,MapMailNode.get(mail));
+                if(!mapMailNode.containsKey(mail)){
+                    mapMailNode.put(mail,i);
+                }else{
+                    dsu.union(i,mapMailNode.get(mail));
                 }
             }
         }
 
-        List<List<String>> mergedMail = new ArrayList<>();
+        List<List<String>> mergedMail = new  ArrayList<>();
 
         for(int i=0;i<n;i++){
             mergedMail.add(new ArrayList<>());
         }
 
-        for(Map.Entry<String,Integer> it : MapMailNode.entrySet()){
-            String mail = it.getKey();
-            int node = ds.find(it.getValue());
+        for(Map.Entry<String,Integer> map : mapMailNode.entrySet()){
+            String mail = map.getKey();
+            int node = dsu.find(map.getValue());
             mergedMail.get(node).add(mail);
+
         }
 
-        List<List<String>> res = new ArrayList<>();
+        List<List<String>> result = new  ArrayList<>();
 
         for(int i=0;i<n;i++){
             if(mergedMail.get(i).isEmpty())continue;
             Collections.sort(mergedMail.get(i));
-            List<String> temp = new ArrayList<>();
 
+            List<String> temp = new  ArrayList<>();
             temp.add(accounts.get(i).get(0));
 
-            for(String mail: mergedMail.get(i)){
+            for(String mail :mergedMail.get(i)){
                 temp.add(mail);
             }
-            res.add(temp);
+            result.add(temp);
         }
-        res.sort((a,b)->a.get(0).compareTo(b.get(0)));
-        return res;
+        return result;
 
-        
+
     }
 }
