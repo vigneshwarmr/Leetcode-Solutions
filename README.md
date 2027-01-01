@@ -609,4 +609,5 @@ java Solution
 | [1667-fix-names-in-a-table](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1683-invalid-tweets) |
 | [1873-calculate-special-bonus](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1873-calculate-special-bonus) |
+| [3436-find-valid-emails](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/3436-find-valid-emails) |
 <!---LeetCode Topics End-->
