@@ -599,6 +599,7 @@ java Solution
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0176-second-highest-salary) |
 | [0584-find-customer-referee](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0595-big-countries) |
 | [0610-triangle-judgement](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0610-triangle-judgement) |
