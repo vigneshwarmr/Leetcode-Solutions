@@ -605,6 +605,7 @@ java Solution
 | [0595-big-countries](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0595-big-countries) |
 | [0610-triangle-judgement](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0620-not-boring-movies) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1148-article-views-i) |
 | [1517-find-users-with-valid-e-mails](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1527-patients-with-a-condition) |
