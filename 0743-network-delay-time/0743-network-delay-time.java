@@ -1,5 +1,6 @@
 class Solution {
     public int networkDelayTime(int[][] times, int n, int k) {
+        PriorityQueue<int[]> pq = new PriorityQueue<>((a,b)->Integer.compare(a[0],b[0]));
         List<List<int[]>> adj = new ArrayList<>();
 
         for(int i=0;i<n;i++){
@@ -13,38 +14,37 @@ class Solution {
             adj.get(u).add(new int[]{w,v});
         }
 
-        PriorityQueue<int[]>minHeap = new PriorityQueue<>((a,b)->Integer.compare(a[0],b[0]));
         int[]distances = new int[n];
         Arrays.fill(distances,(int)1e9);
         distances[k-1]=0;
-        minHeap.offer(new int[]{0,k-1});
+        pq.offer(new int[]{0,k-1});
 
-        while(!minHeap.isEmpty()){
-            int []node = minHeap.poll();
-            int time = node[0];
-            int currentNode = node[1];
+        while(!pq.isEmpty()){
+            int []node= pq.poll();
+            int time= node[0];
+            int currNode = node[1];
 
-            if(time>distances[currentNode]) continue;
+            if(time> distances[currNode]) continue;
 
-            for(int[]edge:adj.get(currentNode)){
-                int timeWeight = edge[0];
+            for(int[]edge:adj.get(currNode)){
+                int nexTime = edge[0];
                 int neighbor = edge[1];
-                int newTime = timeWeight+time;
+
+                int newTime =  nexTime+distances[currNode];
 
                 if(newTime<distances[neighbor]){
                     distances[neighbor]=newTime;
-                    minHeap.offer(new int[]{newTime,neighbor});
-                    
+                    pq.offer(new int[]{newTime,neighbor});
                 }
             }
-        }
 
-        int time=0;
-        for(int i=0;i<n;i++){
-            if(distances[i]==(int)1e9)return-1;
-            time = Math.max(time,distances[i]);
+        }
+        int time =0;
+        for(int d:distances){
+            if(d==(int)1e9)return-1;
+            time = Math.max(time,d);
         }
         return time;
-        
+
     }
 }
