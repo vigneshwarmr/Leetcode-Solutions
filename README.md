@@ -109,6 +109,7 @@ java Solution
 | [0721-accounts-merge](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0752-open-the-lock) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
@@ -176,6 +177,7 @@ java Solution
 | [0740-delete-and-earn](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0752-open-the-lock) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0815-bus-routes](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0815-bus-routes) |
 | [0827-making-a-large-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
@@ -226,6 +228,7 @@ java Solution
 | [0063-unique-paths-ii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0695-max-area-of-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0909-snakes-and-ladders](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -247,6 +250,7 @@ java Solution
 | [0695-max-area-of-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
@@ -268,6 +272,7 @@ java Solution
 | [0684-redundant-connection](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [1267-count-servers-that-communicate](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -432,6 +437,7 @@ java Solution
 | [0209-minimum-size-subarray-sum](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0713-subarray-product-less-than-k) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [1004-max-consecutive-ones-iii](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1631-path-with-minimum-effort) |
@@ -498,6 +504,7 @@ java Solution
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1514-path-with-maximum-probability](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1514-path-with-maximum-probability) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -642,6 +649,11 @@ java Solution
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 | [1514-path-with-maximum-probability](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/1631-path-with-minimum-effort) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/vigneshwarmr/Leetcode-Solutions/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
