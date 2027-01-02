@@ -38,8 +38,8 @@ class Solution {
             int row = node.row;
             int col = node.col;
 
-            if(time> distances[row][col])continue;
-            if(row==n-1 && col==m-1)return time;
+            if(time>distances[row][col])continue;
+            if(row==n-1 && col ==m-1)return time;
 
             for(int i=0;i<4;i++){
                 int nrow = row+dr[i];
@@ -48,17 +48,13 @@ class Solution {
                 if(isValid(n,m,nrow,ncol)){
                     int newTime = Math.max(time,grid[nrow][ncol]);
 
-
                     if(newTime<distances[nrow][ncol]){
                         distances[nrow][ncol]=newTime;
                         pq.offer(new Tuple(newTime,nrow,ncol));
                     }
                 }
             }
-
-        
         }
         return -1;
-
     }
 }
